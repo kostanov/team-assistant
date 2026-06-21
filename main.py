@@ -1,5 +1,10 @@
-def main():
-    print("Hello from team-assistant!")
+import asyncio
+
+from team_assistant.bot import run_bot
+
+
+def main() -> None:
+    asyncio.run(run_bot())
 
 
 if __name__ == "__main__":
